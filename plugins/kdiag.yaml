@@ -1,0 +1,51 @@
+apiVersion: krew.googlecontainertools.github.com/v1alpha2
+kind: Plugin
+metadata:
+  name: kdiag
+spec:
+  version: v0.1.0
+  homepage: https://kdiag.soft2.ai
+  shortDescription: Network diagnostics from inside a pod
+  description: |
+    kdiag adds an ephemeral container with network tools to a pod (or starts
+    a temporary pod) and checks what the pod can reach: the Services of its
+    namespace, the cluster's DNS and API, Services in other namespaces, and
+    the internet (DNS, ping, TCP, HTTPS). Then run curl, dig, nc, ping or
+    wget from the pod's own network, in the same screen.
+  platforms:
+  - selector:
+      matchLabels:
+        os: linux
+        arch: amd64
+    uri: https://github.com/Soft2-Labs/kdiag/releases/download/v0.1.0/kdiag-0.1.0-linux-x64.tar.gz
+    sha256: c44dc021bea5b91a855b31f34e8b50d4a7f13d99fa2d51f038081c92022bc85c
+    files:
+    - from: kdiag-0.1.0-linux-x64/kdiag
+      to: .
+    - from: kdiag-0.1.0-linux-x64/LICENSE
+      to: .
+    bin: kdiag
+  - selector:
+      matchLabels:
+        os: linux
+        arch: arm64
+    uri: https://github.com/Soft2-Labs/kdiag/releases/download/v0.1.0/kdiag-0.1.0-linux-arm64.tar.gz
+    sha256: d93e601ede0c5fab4497b696991de3513932ca9959b0454aa55fa25cf051b0a1
+    files:
+    - from: kdiag-0.1.0-linux-arm64/kdiag
+      to: .
+    - from: kdiag-0.1.0-linux-arm64/LICENSE
+      to: .
+    bin: kdiag
+  - selector:
+      matchLabels:
+        os: windows
+        arch: amd64
+    uri: https://github.com/Soft2-Labs/kdiag/releases/download/v0.1.0/kdiag-0.1.0-windows-x64.zip
+    sha256: ad51df1047eb9ca2ec9f87a5c3999f9f07a886b7a4b10381128d1c87c7a21bfd
+    files:
+    - from: kdiag-0.1.0-windows-x64/kdiag.exe
+      to: .
+    - from: kdiag-0.1.0-windows-x64/LICENSE
+      to: .
+    bin: kdiag.exe
