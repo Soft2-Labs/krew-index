@@ -3,7 +3,7 @@ kind: Plugin
 metadata:
   name: unklog
 spec:
-  version: v0.7.0
+  version: v0.8.0
   homepage: https://unklog.soft2.ai
   shortDescription: Debug pods - logs, previous logs, events, hints
   description: |
@@ -16,35 +16,35 @@ spec:
       matchLabels:
         os: linux
         arch: amd64
-    uri: https://github.com/Soft2-Labs/unklog/releases/download/v0.7.0/unklog-0.7.0-linux-x64.tar.gz
-    sha256: e7ad45016eea74c9cd70b4326074044aebac56963a402a8281f10741b8d12cd3
+    uri: https://github.com/Soft2-Labs/unklog/releases/download/v0.8.0/unklog-0.8.0-linux-x64.tar.gz
+    sha256: 59b074a88a8da536f9d7b0180823509171d8505294b6bb8f0098a38976c55099
     files:
-    - from: unklog-0.7.0-linux-x64/unklog
+    - from: unklog-0.8.0-linux-x64/unklog
       to: .
-    - from: unklog-0.7.0-linux-x64/LICENSE
+    - from: unklog-0.8.0-linux-x64/LICENSE
       to: .
     bin: unklog
   - selector:
       matchLabels:
         os: linux
         arch: arm64
-    uri: https://github.com/Soft2-Labs/unklog/releases/download/v0.7.0/unklog-0.7.0-linux-arm64.tar.gz
-    sha256: 5d4c229d32e7c20507d768a8467f345c8791663cb982cf92145bd62a5abe884e
+    uri: https://github.com/Soft2-Labs/unklog/releases/download/v0.8.0/unklog-0.8.0-linux-arm64.tar.gz
+    sha256: 1f6d385f28cd69804a70d5284be4ddcf5368798d7583eb86756e54d7cb261e92
     files:
-    - from: unklog-0.7.0-linux-arm64/unklog
+    - from: unklog-0.8.0-linux-arm64/unklog
       to: .
-    - from: unklog-0.7.0-linux-arm64/LICENSE
+    - from: unklog-0.8.0-linux-arm64/LICENSE
       to: .
     bin: unklog
   - selector:
       matchLabels:
         os: windows
         arch: amd64
-    uri: https://github.com/Soft2-Labs/unklog/releases/download/v0.7.0/unklog-0.7.0-windows-x64.zip
-    sha256: f37f8e8b754056bfb1449c127a3aad07238b7d38ebd88ad4f96626c4df743a51
+    uri: https://github.com/Soft2-Labs/unklog/releases/download/v0.8.0/unklog-0.8.0-windows-x64.zip
+    sha256: 5dcbdf1ab2d23475f97641762dade0b8003e3d4a0280d504b073cc6a2a3ac8a8
     files:
-    - from: unklog-0.7.0-windows-x64/unklog.exe
+    - from: unklog-0.8.0-windows-x64/unklog.exe
       to: .
-    - from: unklog-0.7.0-windows-x64/LICENSE
+    - from: unklog-0.8.0-windows-x64/LICENSE
       to: .
     bin: unklog.exe
