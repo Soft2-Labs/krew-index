@@ -3,7 +3,7 @@ kind: Plugin
 metadata:
   name: file2pod
 spec:
-  version: v0.1.2
+  version: v0.1.3
   homepage: https://file2pod.soft2.ai
   shortDescription: Copy files to, from and between pods in two panels
   description: |
@@ -17,59 +17,59 @@ spec:
       matchLabels:
         os: linux
         arch: amd64
-    uri: https://github.com/Soft2-Labs/file2pod/releases/download/v0.1.2/file2pod-0.1.2-linux-x64.tar.gz
-    sha256: e048600c4e9452cb871cbce9fada7d2254fa45a722eb6a9d54488da5ba14ba5e
+    uri: https://github.com/Soft2-Labs/file2pod/releases/download/v0.1.3/file2pod-0.1.3-linux-x64.tar.gz
+    sha256: 8a029564973d58ef0d5741369d991f3fbd6d881f5e6e64305bb4a4c590852c1c
     files:
-    - from: file2pod-0.1.2-linux-x64/file2pod
+    - from: file2pod-0.1.3-linux-x64/file2pod
       to: .
-    - from: file2pod-0.1.2-linux-x64/LICENSE
+    - from: file2pod-0.1.3-linux-x64/LICENSE
       to: .
     bin: file2pod
   - selector:
       matchLabels:
         os: linux
         arch: arm64
-    uri: https://github.com/Soft2-Labs/file2pod/releases/download/v0.1.2/file2pod-0.1.2-linux-arm64.tar.gz
-    sha256: 3c23aaea1ca24c0884cba49236b70b89b1faf7b1e8dcd2f93755392f4f815f2e
+    uri: https://github.com/Soft2-Labs/file2pod/releases/download/v0.1.3/file2pod-0.1.3-linux-arm64.tar.gz
+    sha256: 73b6ecfcadf7e1bcdd5412bb0f8c11bb283f76e9f804291a9d785cf94e68117e
     files:
-    - from: file2pod-0.1.2-linux-arm64/file2pod
+    - from: file2pod-0.1.3-linux-arm64/file2pod
       to: .
-    - from: file2pod-0.1.2-linux-arm64/LICENSE
+    - from: file2pod-0.1.3-linux-arm64/LICENSE
       to: .
     bin: file2pod
   - selector:
       matchLabels:
         os: darwin
         arch: amd64
-    uri: https://github.com/Soft2-Labs/file2pod/releases/download/v0.1.2/file2pod-0.1.2-darwin-x64.tar.gz
-    sha256: 084f480f6f6ae019bbf0fc3183aaf71a6ea0d34b4c95423e2b937fd22c15a50a
+    uri: https://github.com/Soft2-Labs/file2pod/releases/download/v0.1.3/file2pod-0.1.3-darwin-x64.tar.gz
+    sha256: 7c1b56e4fe9dec79e494bf6213f28371d82038655af0d53bc5cb288dd9ff0240
     files:
-    - from: file2pod-0.1.2-darwin-x64/file2pod
+    - from: file2pod-0.1.3-darwin-x64/file2pod
       to: .
-    - from: file2pod-0.1.2-darwin-x64/LICENSE
+    - from: file2pod-0.1.3-darwin-x64/LICENSE
       to: .
     bin: file2pod
   - selector:
       matchLabels:
         os: darwin
         arch: arm64
-    uri: https://github.com/Soft2-Labs/file2pod/releases/download/v0.1.2/file2pod-0.1.2-darwin-arm64.tar.gz
-    sha256: 4a0e1a80c499f987bbc74ff0cbbb00378a8f1e4021d7172b4d1c51f4027648c0
+    uri: https://github.com/Soft2-Labs/file2pod/releases/download/v0.1.3/file2pod-0.1.3-darwin-arm64.tar.gz
+    sha256: 1e22546ebb5bd37ab847f3222f77ca4713e4654e8c7716bda0d20165103fe202
     files:
-    - from: file2pod-0.1.2-darwin-arm64/file2pod
+    - from: file2pod-0.1.3-darwin-arm64/file2pod
       to: .
-    - from: file2pod-0.1.2-darwin-arm64/LICENSE
+    - from: file2pod-0.1.3-darwin-arm64/LICENSE
       to: .
     bin: file2pod
   - selector:
       matchLabels:
         os: windows
         arch: amd64
-    uri: https://github.com/Soft2-Labs/file2pod/releases/download/v0.1.2/file2pod-0.1.2-windows-x64.zip
-    sha256: e7be6168103b75c228317fcc6e8b93ee1e7492fa5290475c2cc6fcf3aefa43bd
+    uri: https://github.com/Soft2-Labs/file2pod/releases/download/v0.1.3/file2pod-0.1.3-windows-x64.zip
+    sha256: 4e61451f330939bd3291b198d2f0f1ab7118d377c3d36361977ef266d69d912e
     files:
-    - from: file2pod-0.1.2-windows-x64/file2pod.exe
+    - from: file2pod-0.1.3-windows-x64/file2pod.exe
       to: .
-    - from: file2pod-0.1.2-windows-x64/LICENSE
+    - from: file2pod-0.1.3-windows-x64/LICENSE
       to: .
     bin: file2pod.exe
