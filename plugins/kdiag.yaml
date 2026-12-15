@@ -3,7 +3,7 @@ kind: Plugin
 metadata:
   name: kdiag
 spec:
-  version: v0.1.0
+  version: v0.2.0
   homepage: https://kdiag.soft2.ai
   shortDescription: Network diagnostics from inside a pod
   description: |
@@ -17,35 +17,35 @@ spec:
       matchLabels:
         os: linux
         arch: amd64
-    uri: https://github.com/Soft2-Labs/kdiag/releases/download/v0.1.0/kdiag-0.1.0-linux-x64.tar.gz
-    sha256: c44dc021bea5b91a855b31f34e8b50d4a7f13d99fa2d51f038081c92022bc85c
+    uri: https://github.com/Soft2-Labs/kdiag/releases/download/v0.2.0/kdiag-0.2.0-linux-x64.tar.gz
+    sha256: 6963cce4376209b34dc2705b2329bc3bcb52509b6e0a788af8e9fc46b42980bb
     files:
-    - from: kdiag-0.1.0-linux-x64/kdiag
+    - from: kdiag-0.2.0-linux-x64/kdiag
       to: .
-    - from: kdiag-0.1.0-linux-x64/LICENSE
+    - from: kdiag-0.2.0-linux-x64/LICENSE
       to: .
     bin: kdiag
   - selector:
       matchLabels:
         os: linux
         arch: arm64
-    uri: https://github.com/Soft2-Labs/kdiag/releases/download/v0.1.0/kdiag-0.1.0-linux-arm64.tar.gz
-    sha256: d93e601ede0c5fab4497b696991de3513932ca9959b0454aa55fa25cf051b0a1
+    uri: https://github.com/Soft2-Labs/kdiag/releases/download/v0.2.0/kdiag-0.2.0-linux-arm64.tar.gz
+    sha256: 3af1808b89c60c9139f905e5948a5f782882fec8e5bfba2287b1426e06ef1e44
     files:
-    - from: kdiag-0.1.0-linux-arm64/kdiag
+    - from: kdiag-0.2.0-linux-arm64/kdiag
       to: .
-    - from: kdiag-0.1.0-linux-arm64/LICENSE
+    - from: kdiag-0.2.0-linux-arm64/LICENSE
       to: .
     bin: kdiag
   - selector:
       matchLabels:
         os: windows
         arch: amd64
-    uri: https://github.com/Soft2-Labs/kdiag/releases/download/v0.1.0/kdiag-0.1.0-windows-x64.zip
-    sha256: ad51df1047eb9ca2ec9f87a5c3999f9f07a886b7a4b10381128d1c87c7a21bfd
+    uri: https://github.com/Soft2-Labs/kdiag/releases/download/v0.2.0/kdiag-0.2.0-windows-x64.zip
+    sha256: 991c3df94a6cbb077807c31e05430e6aac694edd7a894b5a404578a2d1a5fd2f
     files:
-    - from: kdiag-0.1.0-windows-x64/kdiag.exe
+    - from: kdiag-0.2.0-windows-x64/kdiag.exe
       to: .
-    - from: kdiag-0.1.0-windows-x64/LICENSE
+    - from: kdiag-0.2.0-windows-x64/LICENSE
       to: .
     bin: kdiag.exe
