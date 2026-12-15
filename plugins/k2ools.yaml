@@ -3,7 +3,7 @@ kind: Plugin
 metadata:
   name: k2ools
 spec:
-  version: v0.1.3
+  version: v0.1.4
   homepage: https://k2ools.soft2.ai
   shortDescription: Browse workloads and open them with unklog, kdiag, file2pod
   description: |
@@ -17,49 +17,49 @@ spec:
       matchLabels:
         os: linux
         arch: amd64
-    uri: https://github.com/Soft2-Labs/k2ools/releases/download/v0.1.3/k2ools-0.1.3-linux-x64.tar.gz
-    sha256: 21ecc1c627b4faa4ec7e2b05795b96425ecf7f7a1a3e127476225e43cd5bd69e
+    uri: https://github.com/Soft2-Labs/k2ools/releases/download/v0.1.4/k2ools-0.1.4-linux-x64.tar.gz
+    sha256: 6a361688d784a025a31c6740556b6e2dd143520e10a0048761d36b9aeb79320d
     files: # k2ools and the tools in its archive: k2ools runs them from beside it
-    - from: k2ools-0.1.3-linux-x64/*
+    - from: k2ools-0.1.4-linux-x64/*
       to: .
     bin: k2ools
   - selector:
       matchLabels:
         os: linux
         arch: arm64
-    uri: https://github.com/Soft2-Labs/k2ools/releases/download/v0.1.3/k2ools-0.1.3-linux-arm64.tar.gz
-    sha256: 91e9ca7de40f6b6c951c74b832bd3cf06da2110af764788727ae7885869963aa
+    uri: https://github.com/Soft2-Labs/k2ools/releases/download/v0.1.4/k2ools-0.1.4-linux-arm64.tar.gz
+    sha256: 1550abc9373a23082a417e8fd117a0ad01d7ad36fd9147c70f1c6ff52fefa549
     files: # k2ools and the tools in its archive: k2ools runs them from beside it
-    - from: k2ools-0.1.3-linux-arm64/*
+    - from: k2ools-0.1.4-linux-arm64/*
       to: .
     bin: k2ools
   - selector:
       matchLabels:
         os: darwin
         arch: amd64
-    uri: https://github.com/Soft2-Labs/k2ools/releases/download/v0.1.3/k2ools-0.1.3-darwin-x64.tar.gz
-    sha256: 2fa83bf9490ae9b251f5a9493c9f127e72206aa99cbfb5f68691c4ba72e71959
+    uri: https://github.com/Soft2-Labs/k2ools/releases/download/v0.1.4/k2ools-0.1.4-darwin-x64.tar.gz
+    sha256: c2394674877c746948711b9b6cbca50de4b73877a80ca19f89912747bf2ef22a
     files: # k2ools and the tools in its archive: k2ools runs them from beside it
-    - from: k2ools-0.1.3-darwin-x64/*
+    - from: k2ools-0.1.4-darwin-x64/*
       to: .
     bin: k2ools
   - selector:
       matchLabels:
         os: darwin
         arch: arm64
-    uri: https://github.com/Soft2-Labs/k2ools/releases/download/v0.1.3/k2ools-0.1.3-darwin-arm64.tar.gz
-    sha256: 03b2bf9ee5ae3b9803b4e7837c497291a38be09e6816721415ceb84adbc88342
+    uri: https://github.com/Soft2-Labs/k2ools/releases/download/v0.1.4/k2ools-0.1.4-darwin-arm64.tar.gz
+    sha256: 64769a4782986a4f2b0f8a7cc3b8c441f074dfe54060f28f8140f1589dff7ed0
     files: # k2ools and the tools in its archive: k2ools runs them from beside it
-    - from: k2ools-0.1.3-darwin-arm64/*
+    - from: k2ools-0.1.4-darwin-arm64/*
       to: .
     bin: k2ools
   - selector:
       matchLabels:
         os: windows
         arch: amd64
-    uri: https://github.com/Soft2-Labs/k2ools/releases/download/v0.1.3/k2ools-0.1.3-windows-x64.zip
-    sha256: 1fd73b79c727378752c76ccde250d6baec565b3a3dce8f40af53117498306607
+    uri: https://github.com/Soft2-Labs/k2ools/releases/download/v0.1.4/k2ools-0.1.4-windows-x64.zip
+    sha256: f51e682dda7c7f1a4c98dee9e97bcde6e646a2fadd9371a655b7c2d1952a07f3
     files: # k2ools and the tools in its archive: k2ools runs them from beside it
-    - from: k2ools-0.1.3-windows-x64/*
+    - from: k2ools-0.1.4-windows-x64/*
       to: .
     bin: k2ools.exe
